@@ -1,3 +1,6 @@
+# ImageNet-100
+/data/imagenet-100/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

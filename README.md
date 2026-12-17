@@ -5,6 +5,16 @@ Konfidenz je Vorhersage anzeigen und unsichere Fälle zur Prüfung markieren.
 
 [Roadmap](ROADMAP.md) · [Methoden, Codestil und Frameworks](METHODEN.md)
 
+## Datensatz
+
+Im Projektordner mit Python 3 und `curl` ausführen (8,41 GB).
+
+```sh
+python3 data/download.py
+```
+
+Das Skript prüft alle 18 Parquet-Dateien per SHA-256. Die Bilder bleiben lokal unter `data/imagenet-100/`.
+
 ## Vorgaben
 
 - [ImageNet-100](https://huggingface.co/datasets/clane9/imagenet-100) mit höchstens **30.000 gelabelten Trainingsbildern**. Weitere Trainingsbilder nur ohne Labels.
