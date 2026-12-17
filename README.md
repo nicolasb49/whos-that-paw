@@ -5,15 +5,19 @@ Konfidenz je Vorhersage anzeigen und unsichere Fälle zur Prüfung markieren.
 
 [Roadmap](ROADMAP.md) · [Methoden, Codestil und Frameworks](METHODEN.md)
 
-## Datensatz
+## Setup
 
-Im Projektordner mit Python 3 und `curl` ausführen (8,41 GB).
+Im Projektordner mit Python 3.13 und `curl` ausführen (macOS/Linux).
 
 ```sh
-python3 data/download.py
+python3.13 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python data/download.py
 ```
 
-Das Skript prüft alle 18 Parquet-Dateien per SHA-256. Die Bilder bleiben lokal unter `data/imagenet-100/`.
+In VS Code `.venv` als Python-Interpreter und Jupyter-Kernel auswählen.
+Der Download (8,41 GB) bleibt lokal unter `data/imagenet-100/`. Das Skript prüft alle 18 Parquet-Dateien per SHA-256.
 
 ## Vorgaben
 
