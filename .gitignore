@@ -1,5 +1,6 @@
 # ImageNet-100
 /data/imagenet-100/
+/data/rgb*
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

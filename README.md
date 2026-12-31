@@ -18,7 +18,8 @@ python data/download.py
 
 In VS Code `.venv` als Python-Interpreter und Jupyter-Kernel auswählen.
 Der Download (8,41 GB) bleibt lokal unter `data/imagenet-100/`. Das Skript prüft alle 18 Parquet-Dateien per SHA-256.
-Die gemeinsame Aufteilung in Training, Validierung und Test steht in `data/split.parquet`.
+Die gemeinsame Aufteilung in Training, Validierung, Schwellen und Test steht in `data/split.parquet`.
+Beim ersten Lauf legt das Notebook die verkleinerten Bilder in `data/` ab (3,5 GB).
 
 ## Vorgaben
 
