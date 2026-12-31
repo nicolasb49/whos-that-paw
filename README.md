@@ -3,7 +3,7 @@
 Fotos für das Tierheim als **Hund, Katze oder Sonstiges** einordnen, bei Hunden die Rasse vorschlagen.
 Konfidenz je Vorhersage anzeigen und unsichere Fälle zur Prüfung markieren.
 
-[Roadmap](ROADMAP.md) · [Methoden, Codestil und Frameworks](METHODEN.md)
+[Notebook](whos_that_paw.ipynb) · [Roadmap](ROADMAP.md) · [Methoden, Codestil und Frameworks](METHODEN.md)
 
 ## Setup
 
@@ -18,6 +18,7 @@ python data/download.py
 
 In VS Code `.venv` als Python-Interpreter und Jupyter-Kernel auswählen.
 Der Download (8,41 GB) bleibt lokal unter `data/imagenet-100/`. Das Skript prüft alle 18 Parquet-Dateien per SHA-256.
+Die gemeinsame Aufteilung in Training, Validierung und Test steht in `data/split.parquet`.
 
 ## Vorgaben
 
