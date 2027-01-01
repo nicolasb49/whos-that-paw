@@ -3,7 +3,7 @@
 Fotos für das Tierheim als **Hund, Katze oder Sonstiges** einordnen, bei Hunden die Rasse vorschlagen.
 Konfidenz je Vorhersage anzeigen und unsichere Fälle zur Prüfung markieren.
 
-[Notebook](whos_that_paw.ipynb) · [Roadmap](ROADMAP.md) · [Methoden, Codestil und Frameworks](METHODEN.md)
+[Notebook](whos_that_paw.ipynb) · [Eigenes CNN](nicolas_cnn.ipynb) · [Roadmap](ROADMAP.md) · [Methoden, Codestil und Frameworks](METHODEN.md)
 
 ## Setup
 
@@ -19,7 +19,8 @@ python data/download.py
 In VS Code `.venv` als Python-Interpreter und Jupyter-Kernel auswählen.
 Der Download (8,41 GB) bleibt lokal unter `data/imagenet-100/`. Das Skript prüft alle 18 Parquet-Dateien per SHA-256.
 Die gemeinsame Aufteilung in Training, Validierung, Schwellen und Test steht in `data/split.parquet`.
-Beim ersten Lauf legt das Notebook die verkleinerten Bilder in `data/` ab (3,5 GB).
+Beim ersten Lauf legt das Notebook die verkleinerten Bilder in `data/` ab (3,5 GB) und lädt die Gewichte des ResNet-18 herunter.
+`nicolas_cnn.ipynb` lädt das trainierte CNN aus `modelle/cnn/`. Zum Neutrainieren dort `TRAINIEREN = True` setzen (etwa eine Stunde auf einem Apple M3 Pro).
 
 ## Vorgaben
 
