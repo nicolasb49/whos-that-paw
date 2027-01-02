@@ -2,6 +2,9 @@
 /data/imagenet-100/
 /data/rgb*
 
+# Gewichte der einzelnen Trainingsläufe, das beste Modell liegt in modelle/cnn/model.pth
+/modelle/cnn/laeufe/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
