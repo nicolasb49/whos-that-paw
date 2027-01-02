@@ -4,6 +4,7 @@
 
 # Gewichte der einzelnen Trainingsläufe, das beste Modell liegt in modelle/cnn/model.pth
 /modelle/cnn/laeufe/
+/modelle/resnet18/laeufe/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
